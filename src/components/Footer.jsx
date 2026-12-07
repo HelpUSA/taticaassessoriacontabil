@@ -117,8 +117,8 @@ export default function Footer({ t }) {
               <button
                 type="button"
                 onClick={() => setShowLoginModal(true)}
-                className="text-xs text-blue-400 hover:underline flex items-center gap-1"
-                style={{ background: 'none', border: 'none', cursor: 'pointer', padding: 0 }}
+                className="text-xs hover:underline flex items-center gap-1"
+                style={{ background: 'none', border: 'none', cursor: 'pointer', padding: 0, color: '#93c5fd', fontWeight: 600 }}
               >
                 🔒 Área Administrativa / Login do Setor Fiscal
               </button>
@@ -190,11 +190,11 @@ export default function Footer({ t }) {
                   />
                 </div>
 
-                <div className="flex items-center justify-between text-xs text-gray-400 my-2">
-                  <label className="flex items-center gap-2 cursor-pointer">
+                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '12px', fontSize: '12px', color: '#94a3b8', margin: '10px 0' }}>
+                  <label style={{ display: 'flex', alignItems: 'center', gap: '6px', cursor: 'pointer' }}>
                     <input type="checkbox" defaultChecked /> Manter conectado
                   </label>
-                  <a href="#/contato" onClick={() => setShowLoginModal(false)} className="text-blue-400 hover:underline">
+                  <a href="#/contato" onClick={() => setShowLoginModal(false)} style={{ color: '#60a5fa', textDecoration: 'none' }}>
                     Esqueceu a senha?
                   </a>
                 </div>

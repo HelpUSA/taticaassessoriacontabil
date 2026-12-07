@@ -43,7 +43,7 @@ export default function Navbar({ lang = 'pt', setLang, t }) {
 
         {/* Menu Principal */}
         <div id="primary-menu" className={`nav-links ${open ? 'open' : ''}`}>
-          <NavLink to="/" end onClick={() => setOpen(false)}>Início</NavLink>
+          <NavLink to="/" end onClick={() => setOpen(false)}>{t.nav.inicio || (lang === 'en' ? 'Home' : 'Início')}</NavLink>
           <NavLink to="/servicos" onClick={() => setOpen(false)}>{t.nav.servicos}</NavLink>
           <NavLink to="/segmentos" onClick={() => setOpen(false)}>{t.nav.segmentos}</NavLink>
           <NavLink to="/beneficios" onClick={() => setOpen(false)}>{t.nav.beneficios}</NavLink>
